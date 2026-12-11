@@ -25,39 +25,45 @@ footer{margin-top:3rem;padding-top:1.4rem;border-top:1px solid var(--rule);color
 <body>
 <main>
 <h1>Privacy Policy — Chargeville</h1>
-<p class="updated">Last updated: 16 September 2026</p>
-<p>EV Station Games (&quot;we&quot;, &quot;us&quot;) makes the mobile game <em>Chargeville</em> (the &quot;Game&quot;). This policy explains what the Game collects, why, and what you can do about it. We do not ask you to create an account and we never ask for your name, address or phone number.</p>
+<p class="updated">Last updated: 11 December 2026</p>
+<p>Solo Mobile Developer, also known as EV Station Games (&quot;we&quot;, &quot;us&quot;), makes the mobile game <em>Chargeville</em> (the &quot;Game&quot;). This policy explains what the Game collects, why, and what you can do about it. You don't need to create an account, and we never ask for your name, address or phone number. To back up your progress, the Game creates an anonymous game account for you; signing in with Game Center (iOS) or, in versions of the Game that offer it, Google Play Games (Android) is optional.</p>
 <h2>What stays on your device</h2>
-<p>Your progress — station level, money, gems, staff, upgrades, cities, settings and tutorial state — is saved in a file on your device. We cannot read it, and it is removed when you delete the Game.</p>
+<p>Your progress — station level, money, gems, staff, upgrades, cities, settings and tutorial state — is saved in a file on your device. It is removed when you delete the Game.</p>
+<h2>Cloud save and sign-in</h2>
+<p>The Game also keeps a copy of your progress in the cloud, in Google Cloud Firestore (part of Google Firebase), as a backup. The copy is stored under an anonymous game account that Firebase Authentication creates the first time you open the Game. The account is identified by a random user ID, not by your name or email address.</p>
+<p>If you sign in with Game Center (iOS) or Google Play Games (Android, in versions of the Game that offer it), the Game links your game account to it, so your progress can come back when you reinstall the Game or play on another device. Without that sign-in, the Game can't bring your progress to another device, and it may be lost when you delete the Game.</p>
+<p>Purchases are not part of the save; they come from the App Store or Google Play. How to delete your game account and the cloud save is described in <a href="delete-account.html">Delete your account</a>.</p>
 <h2>What is collected</h2>
 <table><thead><tr><th>Data</th><th>Collected by</th><th>Why</th><th>Linked to you</th></tr></thead><tbody>
 <tr><td>Advertising identifier (IDFA / Advertising ID)</td><td>Google AdMob</td><td>To show the rewarded ads you choose to watch and to measure them</td><td>No</td></tr>
 <tr><td>Usage data (levels reached, features used, session length)</td><td>Google Firebase Analytics</td><td>To understand which parts of the Game people enjoy and where they get stuck</td><td>No</td></tr>
 <tr><td>Crash reports and device model / OS version</td><td>Google Firebase Crashlytics</td><td>To find and fix crashes</td><td>No</td></tr>
+<tr><td>Game account ID (a random user ID) and, if you sign in, the ID and player name of your Game Center or Google Play Games account</td><td>Google Firebase Authentication</td><td>To keep your cloud save and bring it back after a reinstall or on another device</td><td>Yes</td></tr>
+<tr><td>Game progress (the same game state as the save on your device)</td><td>Google Cloud Firestore (Firebase)</td><td>To back up your progress</td><td>Yes</td></tr>
 <tr><td>Purchase history (which in-app product was bought)</td><td>Apple / Google, Unity IAP</td><td>To deliver what you bought and to restore purchases</td><td>No</td></tr>
 </tbody></table>
-<p>We do not collect your location, contacts, photos, microphone or camera data. We do not sell personal data.</p>
+<p>The Game does not ask for access to your location, contacts, photos, microphone or camera. Google&#x27;s ad and analytics services may estimate your general location from your IP address. We do not sell personal data.</p>
 <h2>Advertising and tracking</h2>
 <p>Ads in the Game are <strong>optional</strong>: a video only plays when you choose to watch one (for example to double your offline income or to speed up a build). There are no forced ads between levels.</p>
-<p>On iOS, before the first ad we ask for permission to use the advertising identifier (App Tracking Transparency). If you decline, ads still work — they are simply less relevant to you. You can change this choice at any time in <strong>Settings → Privacy &amp; Security → Tracking</strong>, or reset the identifier in <strong>Settings → Privacy &amp; Security → Apple Advertising</strong>.</p>
-<p>Google&#x27;s use of advertising data is described in Google&#x27;s privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> and <a href="https://support.google.com/admob/answer/6128543">https://support.google.com/admob/answer/6128543</a>.</p>
+<p>On iOS, before the first ad we ask for permission to use the advertising identifier (App Tracking Transparency). If you decline, ads still work — they are simply less relevant to you. You can change this choice at any time in <strong>Settings → Privacy &amp; Security → Tracking</strong>.</p>
+<p>Google&#x27;s use of advertising data is described in Google&#x27;s privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> and <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>.</p>
 <h2>Analytics opt-out</h2>
 <p>The Game has an <strong>Analytics</strong> switch in its own Settings menu. Turning it off stops the Game from sending usage events. Crash reports may still be sent so that we can keep the Game stable.</p>
 <h2>Children</h2>
-<p>The Game is rated 4+ and is not directed at children under 13. We do not knowingly collect personal data from children. If you believe a child has provided personal data to us, contact us and we will delete it.</p>
+<p>The Game is rated 4+ and is not directed at children under 13. We do not knowingly collect personal data from children. If you believe a child has provided personal data to us, contact us and we will delete any such data we can find.</p>
 <h2>Your rights (GDPR / UK GDPR / CCPA)</h2>
-<p>If you are in the European Economic Area, the United Kingdom or California, you may ask us to confirm what data relates to you, to delete it, or to object to its processing. Because we do not hold an account for you, we may need the advertising identifier or a purchase receipt to find the data. Write to the address below and we will answer within 30 days.</p>
-<p>In the EEA and the UK, the Game asks for your consent to personalised advertising the first time it runs an ad, using Google&#x27;s consent form. You can withdraw that consent from the Game&#x27;s Settings menu.</p>
+<p>If you are in the European Economic Area, the United Kingdom or California, you may ask us to confirm what data relates to you, to delete it, or to object to its processing. Because we don't know your name or email address, we may need the player name of your Game Center or Google Play Games account, the advertising identifier or a purchase receipt to find the data. Write to the address below and we will answer within 30 days.</p>
+<p>In the EEA and the UK, the Game asks for your consent to personalised advertising when you first open it, using Google&#x27;s consent form. The Game&#x27;s Settings menu does not yet have an option to change that choice later.</p>
 <h2>Data retention</h2>
-<p>Analytics and crash data are kept by Google for up to 14 months and then deleted automatically. Purchase records are kept as long as the store keeps them, so that purchases can be restored.</p>
+<p>Analytics and crash data are kept by Google for up to 14 months and then deleted automatically. Purchase records are kept as long as the store keeps them, so that purchases can be restored. The game account and the cloud save are kept until the account is deleted.</p>
 <h2>Third-party services used</h2>
-<ul><li>Google AdMob — <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li><li>Google Firebase (Analytics, Crashlytics) — <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li><li>Unity In-App Purchasing — <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">https://unity.com/legal/game-player-and-app-user-privacy-policy</a></li><li>Apple App Store / Google Play — purchases and receipts</li></ul>
+<ul><li>Google AdMob — <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li><li>Google Firebase (Analytics, Crashlytics, Authentication, Cloud Firestore) — <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li><li>Apple Game Center and Google Play Games services — optional sign-in for the cloud save — <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a>, <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li><li>Unity In-App Purchasing — <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">https://unity.com/legal/game-player-and-app-user-privacy-policy</a></li><li>Apple App Store / Google Play — purchases and receipts</li></ul>
 <h2>Changes</h2>
 <p>If this policy changes, the date at the top changes with it, and the new version appears at this address.</p>
 <h2>Contact</h2>
-<p>EV Station Games</p>
+<p>Solo Mobile Developer (EV Station Games)</p>
 <p>Email: <a href="mailto:gulomovmazizullo@gmail.com">gulomovmazizullo@gmail.com</a></p>
-<footer>Chargeville — EV Station Games</footer>
+<footer>Chargeville — EV Station Games · <a href="terms.html">Terms of service</a></footer>
 </main>
 </body>
 </html>
